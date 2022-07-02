@@ -1,4 +1,5 @@
-# T8100 (AKA Lamentablet 2021)
+# T8100 (AKA Lamentablet 2021/22)
+The T8100 is a tablet that is given away in many consumer organizations in Europe for subscribing to them in 2021/2022. Some of these organizations have been OCU in Spain, Deco Proteste in Portugal and Altroconsumo on Italia.
 
 ## Features/Caracteristicas:
     CPU: Allwinner A100 (QuadCore Cortex-A53 1,5Ghz)
